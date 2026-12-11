@@ -7,6 +7,7 @@
  * Author URI: https://ko-fi.com/multicolorplugins
  * Plugin URI: https://github.com/ModoCMS-Plugins/plugin-modo-deepl
  * Text Domain: modo-deepl
+ * Credits: i18n DeepL Page Translation by Astrid Hanssen (functional inspiration).
  *
  * @package ModoDeepL
  */

@@ -214,6 +214,10 @@ Wersja schematu jest zapisana w `settings` jako `mdl_schema_version`.
 
 ---
 
+## Inspiracja
+
+- **i18n DeepL Page Translation** — **Astrid Hanssen**, [repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n_DeepL_Page_Translation). Inspiracja funkcjonalna; implementacja dla Modo CMS została napisana od zera i nie kopiuje kodu oryginału.
+
 ## 11. Licencja
 
 MIT © 2026 [multicolor-rgb](https://ko-fi.com/multicolorplugins)

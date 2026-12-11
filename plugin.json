@@ -10,10 +10,27 @@
   "license": "MIT",
   "description": "Tłumaczenia stron i wpisów przez DeepL API — nowe wersje robocze, kolejka zadań i bezpieczne zarządzanie kluczem.",
   "description_en": "Translate pages and posts with the DeepL API — new drafts, a job queue and safe API-key handling.",
-  "languages": ["pl", "en"],
-  "tags": ["translation", "deepl", "multilingual", "i18n", "automation"],
+  "languages": [
+    "pl",
+    "en"
+  ],
+  "tags": [
+    "translation",
+    "deepl",
+    "multilingual",
+    "i18n",
+    "automation"
+  ],
   "requires": {
     "php": ">=8.0",
     "modo": ">=3.0"
-  }
+  },
+  "credits": [
+    {
+      "name": "i18n DeepL Page Translation",
+      "author": "Astrid Hanssen",
+      "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n_DeepL_Page_Translation",
+      "note": "Functional inspiration only; independent implementation for Modo CMS."
+    }
+  ]
 }

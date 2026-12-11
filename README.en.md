@@ -212,6 +212,10 @@ The schema version is stored in `settings` as `mdl_schema_version`.
 
 ---
 
+## Credits
+
+- **i18n DeepL Page Translation** — **Astrid Hanssen**, [repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n_DeepL_Page_Translation). Functional inspiration only; the Modo CMS implementation was written independently and does not copy the original code.
+
 ## 11. License
 
 MIT © 2026 [multicolor-rgb](https://ko-fi.com/multicolorplugins)
