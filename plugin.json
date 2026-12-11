@@ -1,0 +1,19 @@
+{
+  "id": "modo-deepl",
+  "name": "Modo DeepL",
+  "version": "1.0.0",
+  "author": "multicolor-rgb",
+  "author_url": "https://ko-fi.com/multicolorplugins",
+  "plugin_url": "https://github.com/ModoCMS-Plugins/plugin-modo-deepl",
+  "donate_url": "https://ko-fi.com/multicolorplugins",
+  "entry": "modo-deepl.php",
+  "license": "MIT",
+  "description": "Tłumaczenia stron i wpisów przez DeepL API — nowe wersje robocze, kolejka zadań i bezpieczne zarządzanie kluczem.",
+  "description_en": "Translate pages and posts with the DeepL API — new drafts, a job queue and safe API-key handling.",
+  "languages": ["pl", "en"],
+  "tags": ["translation", "deepl", "multilingual", "i18n", "automation"],
+  "requires": {
+    "php": ">=8.0",
+    "modo": ">=3.0"
+  }
+}
